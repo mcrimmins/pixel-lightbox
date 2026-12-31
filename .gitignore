@@ -1,0 +1,13 @@
+# your own location
+private.h
+# compiled firmware can contain your location
+*.bin
+*.elf
+*.map
+build/
+# slicer and system files
+*.gcode
+*.gcode.3mf
+.DS_Store
+Thumbs.db
+__pycache__/
